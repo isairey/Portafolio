@@ -1,569 +1,240 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
 
-    <title>Isai Reyes Peña | Full Stack Developer</title>
+  <!-- EDITAR: título y descripción (lo que aparece en Google) -->
+  <title>Tu Nombre · Desarrollador de software</title>
+  <meta name="description" content="Portafolio de Tu Nombre, desarrollador de software. Proyectos, experiencia, habilidades y contacto.">
+  <meta name="author" content="Tu Nombre">
+  <meta name="theme-color" content="#ffffff">
+  <!-- EDITAR cuando tengas tu dominio final: <link rel="canonical" href="https://tudominio.com/"> -->
 
-    <meta name="description" content="Portafolio profesional de Isai Reyes Peña, desarrollador Full Stack especializado en React, Laravel, Flutter, PostgreSQL, Web3 y Robótica.">
+  <!-- Vista previa al compartir el enlace (WhatsApp, LinkedIn, X) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Tu Nombre · Desarrollador de software">
+  <meta property="og:description" content="Proyectos, experiencia y habilidades en desarrollo de software.">
+  <!-- EDITAR: sube una imagen de 1200x630 a assets/og-image.png y descomenta
+  <meta property="og:image" content="https://tudominio.com/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  -->
 
-    <meta name="keywords" content="Full Stack Developer, React, Laravel, Flutter, Web3, Robótica, PostgreSQL, GitHub">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='88'%3E%F0%9F%91%8B%3C/text%3E%3C/svg%3E">
 
-    <meta name="author" content="Isai Reyes Peña">
+  <!-- Datos estructurados para buscadores. EDITAR nombre, url y puesto -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tu Nombre",
+    "jobTitle": "Desarrollador de software",
+    "url": "https://tudominio.com",
+    "sameAs": ["https://github.com/isairey"]
+  }
+  </script>
 
-    <link rel="stylesheet" href="styles.css">
+  <!-- Aplica el tema guardado antes de pintar la página (evita parpadeos) -->
+  <script>
+    (function () {
+      var theme = null;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (!theme) theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js'); // activa mejoras que dependen de JavaScript
+    })();
+  </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
+
 <body>
+  <!-- Íconos reutilizables: se usan con <svg><use href="#i-nombre"></use></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-github" viewBox="0 0 16 16"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2.2 2.2 0 0 1 4.4 0V16"/></g></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></g></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></g></symbol>
+  </svg>
 
-    <!-- ========================= -->
-    <!-- HEADER -->
-    <!-- ========================= -->
+  <a class="skip-link" href="#main">Saltar al contenido</a>
 
-    <header class="header">
+  <!-- ============ NAVEGACIÓN ============ -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#top" aria-label="Ir al inicio">Tu Nombre</a>
 
-        <div class="container">
+      <nav class="nav__menu" id="nav-menu" aria-label="Principal">
+        <ul class="nav__links">
+          <li><a href="#about">Sobre mí</a></li>
+          <li><a href="#projects">Proyectos</a></li>
+          <li><a href="#experience">Experiencia</a></li>
+          <li><a href="#skills">Habilidades</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
 
-            <nav class="navbar">
+      <div class="nav__tools">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar entre tema claro y oscuro">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" stroke="none"/>
+          </svg>
+        </button>
 
-                <a href="#" class="logo">
-                    <span>IRP</span>
-                </a>
+        <button class="icon-btn nav__toggle" id="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
 
-                <ul class="nav-links">
+  <main id="main">
 
-                    <li>
-                        <a href="#about">Sobre mí</a>
-                    </li>
+    <!-- ============ INICIO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container">
+        <!-- EDITAR o borrar si no aplica -->
+        <p class="hero__status">
+          <span class="status-dot" aria-hidden="true"></span>
+          Disponible para nuevos proyectos
+        </p>
 
-                    <li>
-                        <a href="#skills">Habilidades</a>
-                    </li>
+        <h1 class="hero__title" id="hero-title">Tu Nombre</h1>
+        <p class="hero__role">Desarrollador de software</p>
+        <p class="hero__lead">
+          Construyo sitios y aplicaciones web claras, rápidas y fáciles de mantener.
+          Aquí puedes ver mis proyectos, mi experiencia y cómo trabajar conmigo.
+        </p>
 
-                    <li>
-                        <a href="#experience">Experiencia</a>
-                    </li>
-
-                    <li>
-                        <a href="#projects">Proyectos</a>
-                    </li>
-
-                    <li>
-                        <a href="#contact">Contacto</a>
-                    </li>
-
-                </ul>
-
-                <button class="menu-btn">
-                    ☰
-                </button>
-
-            </nav>
-
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">Ver proyectos</a>
+          <!-- EDITAR: coloca tu CV en assets/cv.pdf -->
+          <a class="btn" href="assets/cv.pdf" download>
+            <svg width="16" height="16" aria-hidden="true"><use href="#i-download"/></svg>
+            Descargar CV
+          </a>
         </div>
 
-    </header>
-
-    <!-- ========================= -->
-    <!-- HERO -->
-    <!-- ========================= -->
-
-    <section class="hero">
-
-        <div class="container hero-container">
-
-            <div class="hero-content">
-
-                <span class="hero-badge">
-
-                    Full Stack Developer
-
-                </span>
-
-                <h1>
-
-                    Isai Reyes Peña
-
-                </h1>
-
-                <h2>
-
-                    Desarrollo Web, Web3 y Robótica
-
-                </h2>
-
-                <p>
-
-                    Ingeniero en Sistemas con experiencia
-                    construyendo aplicaciones web,
-                    sistemas administrativos,
-                    soluciones móviles,
-                    proyectos blockchain y robots
-                    seguidores de línea de alto rendimiento.
-
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#projects" class="btn btn-primary">
-                        Ver Proyectos
-                    </a>
-
-                    <a
-                        href="assets/documents/CV_Isai_Reyes_Pena.pdf"
-                        target="_blank"
-                        class="btn btn-secondary">
-
-                        Descargar CV
-
-                    </a>
-
-                </div>
-
-                <div class="social-links">
-
-                    <a href="https://github.com/isairey" target="_blank">
-                        GitHub
-                    </a>
-
-                    <a href="#" target="_blank">
-                        LinkedIn
-                    </a>
-
-                </div>
-
-            </div>
-
-            <div class="hero-image">
-
-                <img
-                    src="assets/images/profile.jpg"
-                    alt="Isai Reyes Peña">
-
-            </div>
-
-        </div>
-
+        <ul class="social" aria-label="Mis redes">
+          <li>
+            <a href="https://github.com/isairey" target="_blank" rel="noopener noreferrer" aria-label="GitHub (se abre en una pestaña nueva)">
+              <svg width="20" height="20" aria-hidden="true"><use href="#i-github"/></svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+          <li>
+            <!-- EDITAR: tu perfil de LinkedIn -->
+            <a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (se abre en una pestaña nueva)">
+              <svg width="20" height="20" aria-hidden="true"><use href="#i-linkedin"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+          <li>
+            <!-- EDITAR: tu correo -->
+            <a href="mailto:tu@correo.com" aria-label="Enviar correo">
+              <svg width="20" height="20" aria-hidden="true"><use href="#i-mail"/></svg>
+              <span>Correo</span>
+            </a>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <!-- ========================= -->
-    <!-- ESTADISTICAS -->
-    <!-- ========================= -->
+    <!--
+      CONTRATO DE LAS SECCIONES
+      - Aquí en el index vive el encabezado de cada sección (h2 + intro): así los buscadores y
+        lectores de pantalla ven la estructura aunque el JS tarde en cargar.
+      - En sections/*.html va SOLO el contenido (sin <h2>), que script.js inyecta en .section__body.
+    -->
 
-    <section class="stats">
-
-        <div class="container">
-
-            <div class="stats-grid">
-
-                <div class="stat-card">
-                    <h3>500+</h3>
-                    <p>Repositorios</p>
-                </div>
-
-                <div class="stat-card">
-                    <h3>20+</h3>
-                    <p>Proyectos</p>
-                </div>
-
-                <div class="stat-card">
-                    <h3>10+</h3>
-                    <p>Tecnologías</p>
-                </div>
-
-                <div class="stat-card">
-                    <h3>100%</h3>
-                    <p>Pasión por el Desarrollo</p>
-                </div>
-
-            </div>
-
-        </div>
-
+    <!-- ============ SOBRE MÍ ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="about-title">Sobre mí</h2>
+          <p class="section__intro">Quién soy, cómo trabajo y qué me interesa.</p>
+        </header>
+        <div class="section__body" data-include="sections/about.html"></div>
+      </div>
     </section>
 
-    <!-- ========================= -->
-    <!-- ABOUT -->
-    <!-- ========================= -->
-
-    <section id="about" class="section">
-
-        <div class="container">
-
-            <div class="section-header">
-
-                <span class="section-tag">
-                    Sobre mí
-                </span>
-
-                <h2>
-                    Desarrollador Full Stack apasionado por la tecnología
-                </h2>
-
-            </div>
-
-            <div class="about-grid">
-
-                <div class="about-card">
-
-                    <h3>Quién soy</h3>
-
-                    <p>
-                        Soy Isai Reyes Peña, desarrollador de software e
-                        ingeniero en sistemas enfocado en crear soluciones
-                        modernas y escalables.
-                    </p>
-
-                </div>
-
-                <div class="about-card">
-
-                    <h3>Ubicación</h3>
-
-                    <p>
-                        Tlaxiaco, Oaxaca, México.
-                    </p>
-
-                </div>
-
-                <div class="about-card">
-
-                    <h3>Especialidades</h3>
-
-                    <p>
-                        React, Laravel, Spring Boot,
-                        PostgreSQL, Flutter,
-                        GitHub y Web3.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <!-- ============ PROYECTOS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="projects-title">Proyectos</h2>
+          <p class="section__intro">Una selección de lo que he construido, con las tecnologías que usé.</p>
+        </header>
+        <div class="section__body" data-include="sections/projects.html"></div>
+        <p class="section__more">
+          <a class="link" href="https://github.com/isairey?tab=repositories" target="_blank" rel="noopener noreferrer">
+            Ver todos mis repositorios en GitHub
+          </a>
+        </p>
+      </div>
     </section>
 
-    <!-- ========================= -->
-    <!-- SKILLS -->
-    <!-- ========================= -->
-
-    <section id="skills" class="section gray">
-
-        <div class="container">
-
-            <div class="section-header">
-
-                <span class="section-tag">
-                    Tecnologías
-                </span>
-
-                <h2>
-                    Stack Tecnológico
-                </h2>
-
-            </div>
-
-            <div class="skills-grid">
-
-                <div class="skill-card">
-
-                    <h3>Frontend</h3>
-
-                    <ul>
-                        <li>React</li>
-                        <li>JavaScript</li>
-                        <li>HTML5</li>
-                        <li>CSS3</li>
-                    </ul>
-
-                </div>
-
-                <div class="skill-card">
-
-                    <h3>Backend</h3>
-
-                    <ul>
-                        <li>Laravel</li>
-                        <li>Spring Boot</li>
-                        <li>PHP</li>
-                        <li>Java</li>
-                    </ul>
-
-                </div>
-
-                <div class="skill-card">
-
-                    <h3>Base de Datos</h3>
-
-                    <ul>
-                        <li>PostgreSQL</li>
-                        <li>MySQL</li>
-                        <li>SQLite</li>
-                    </ul>
-
-                </div>
-
-                <div class="skill-card">
-
-                    <h3>Otros</h3>
-
-                    <ul>
-                        <li>Flutter</li>
-                        <li>Git</li>
-                        <li>GitHub</li>
-                        <li>Web3</li>
-                    </ul>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <!-- ============ EXPERIENCIA ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="experience-title">Experiencia y formación</h2>
+          <p class="section__intro">Mi recorrido profesional y académico.</p>
+        </header>
+        <div class="section__body" data-include="sections/experience.html"></div>
+      </div>
     </section>
 
-    <!-- ========================= -->
-    <!-- EXPERIENCE -->
-    <!-- ========================= -->
-
-    <section id="experience" class="section">
-
-        <div class="container">
-
-            <div class="section-header">
-
-                <span class="section-tag">
-                    Experiencia
-                </span>
-
-                <h2>
-                    Trayectoria Profesional
-                </h2>
-
-            </div>
-
-            <div class="timeline">
-
-                <div class="timeline-item">
-
-                    <h3>
-                        Full Stack Developer
-                    </h3>
-
-                    <h4>
-                        Studio Mantis
-                    </h4>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <h3>
-                        Desarrollador Full Stack
-                    </h3>
-
-                    <h4>
-                        GESMujer
-                    </h4>
-
-                </div>
-
-                <div class="timeline-item">
-
-                    <h3>
-                        Colaborador Open Source
-                    </h3>
-
-                    <h4>
-                        GitHub Community
-                    </h4>
-
-                </div>
-
-            </div>
-
-        </div>
-
+    <!-- ============ HABILIDADES ============ -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="skills-title">Habilidades</h2>
+          <p class="section__intro">Las tecnologías y herramientas con las que trabajo.</p>
+        </header>
+        <div class="section__body" data-include="sections/skills.html"></div>
+      </div>
     </section>
 
-    <!-- ========================= -->
-    <!-- PROJECTS -->
-    <!-- ========================= -->
-
-    <section id="projects" class="section gray">
-
-        <div class="container">
-
-            <div class="section-header">
-
-                <span class="section-tag">
-                    Proyectos
-                </span>
-
-                <h2>
-                    Proyectos Destacados
-                </h2>
-
-            </div>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-
-                    <img
-                        src="assets/images/proyecto-erp.png"
-                        alt="ERP Municipal">
-
-                    <div class="project-content">
-
-                        <h3>
-                            ERP Municipal
-                        </h3>
-
-                        <p>
-                            Sistema integral para la
-                            administración municipal
-                            desarrollado con React
-                            y Laravel.
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <article class="project-card">
-
-                    <img
-                        src="assets/images/proyecto-pos.png"
-                        alt="POS">
-
-                    <div class="project-content">
-
-                        <h3>
-                            Sistema POS
-                        </h3>
-
-                        <p>
-                            Plataforma de punto de venta
-                            para negocios locales.
-                        </p>
-
-                    </div>
-
-                </article>
-
-                <article class="project-card">
-
-                    <img
-                        src="assets/images/proyecto-robot.png"
-                        alt="Robot">
-
-                    <div class="project-content">
-
-                        <h3>
-                            Robot Seguidor de Línea
-                        </h3>
-
-                        <p>
-                            Diseño competitivo con
-                            motores coreless y
-                            sistema de turbina.
-                        </p>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </div>
-
+    <!-- ============ CONTACTO ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section__header">
+          <h2 id="contact-title">Contacto</h2>
+          <p class="section__intro">¿Tienes un proyecto o una oportunidad? Escríbeme y te respondo pronto.</p>
+        </header>
+        <div class="section__body" data-include="sections/contact.html"></div>
+      </div>
     </section>
 
-    <!-- ========================= -->
-    <!-- CONTACT -->
-    <!-- ========================= -->
+    <!-- Respaldo si el navegador tiene JavaScript desactivado -->
+    <noscript>
+      <div class="container noscript">
+        <p>Para ver las secciones de este sitio necesitas activar JavaScript. Mientras tanto, puedes ver mi trabajo en
+          <a href="https://github.com/isairey">GitHub</a>.</p>
+      </div>
+    </noscript>
+  </main>
 
-    <section id="contact" class="section">
+  <!-- ============ PIE DE PÁGINA ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="year">2026</span> Tu Nombre. Todos los derechos reservados.</p>
 
-        <div class="container">
-
-            <div class="section-header">
-
-                <span class="section-tag">
-                    Contacto
-                </span>
-
-                <h2>
-                    Trabajemos Juntos
-                </h2>
-
-            </div>
-
-            <div class="contact-grid">
-
-                <div class="contact-card">
-
-                    <h3>Email</h3>
-
-                    <p>
-                        tu-correo@email.com
-                    </p>
-
-                </div>
-
-                <div class="contact-card">
-
-                    <h3>GitHub</h3>
-
-                    <p>
-                        github.com/isairey
-                    </p>
-
-                </div>
-
-                <div class="contact-card">
-
-                    <h3>Ubicación</h3>
-
-                    <p>
-                        Tlaxiaco, Oaxaca, México
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-    <!-- ========================= -->
-    <!-- FOOTER -->
-    <!-- ========================= -->
-
-    <footer class="footer">
-
-        <div class="container">
-
-            <p>
-                © 2026 Isai Reyes Peña.
-                Todos los derechos reservados.
-            </p>
-
-        </div>
-
-    </footer>
-
-    <script src="script.js"></script>
-
+      <nav aria-label="Pie de página">
+        <ul class="footer__links">
+          <li><a href="https://github.com/isairey" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#top">Volver arriba</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
