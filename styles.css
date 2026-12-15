@@ -691,3 +691,19 @@ a.link[target="_blank"]::after {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; }
 }
+
+.entry__pdf {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+}
+.entry__pdf:hover {
+  background: #2563eb;
+  color: #fff;
+}
