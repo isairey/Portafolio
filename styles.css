@@ -707,3 +707,207 @@ a.link[target="_blank"]::after {
   background: #2563eb;
   color: #fff;
 }
+
+
+
+/* ============ SOBRE MÍ ============ */
+.about {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+  color: #1f2430; /* negro/gris oscuro, legible */
+  line-height: 1.7;
+}
+
+@media (max-width: 800px) {
+  .about {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about__text p {
+  margin: 0 0 0.9rem;
+  font-size: 1rem;
+}
+
+.about__lead {
+  font-size: 1.05rem;
+  color: #111318;
+}
+
+/* Datos rápidos: lista simple con línea divisoria, sin tarjeta llamativa */
+.facts {
+  margin: 0;
+  padding: 0 0 0 1.25rem;
+  border-left: 2px solid #e2e4ea;
+}
+
+.facts__row + .facts__row {
+  margin-top: 0.9rem;
+}
+
+.facts dt {
+  font-size: 0.85rem;
+  color: #555c6b;
+  margin-bottom: 0.1rem;
+}
+
+.facts dd {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #1f2430;
+}
+
+/* ============ LOGROS ============ */
+.achievements {
+  margin-top: 2.5rem;
+}
+
+.achievements__title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #111318;
+  margin-bottom: 1rem;
+}
+
+.achievements__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.achievement {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid #e8eaef;
+}
+
+.achievement:last-child {
+  border-bottom: none;
+}
+
+.achievement__event {
+  font-weight: 600;
+  color: #111318;
+  margin: 0 0 0.2rem;
+}
+
+.achievement__results {
+  list-style: disc;
+  padding-left: 1.2rem;
+  margin: 0;
+  font-size: 0.95rem;
+  color: #1f2430;
+}
+
+
+
+/* ============ LOGROS ============ */
+.achievements {
+  margin-top: 2.5rem;
+}
+
+.achievements__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-bottom: 1.1rem;
+}
+
+.achievements__title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #111318;
+  margin: 0;
+}
+
+.achievements__summary {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #555c6b;
+}
+
+.achievements__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 0.9rem;
+}
+
+.achievement {
+  position: relative;
+  padding: 1rem 1.1rem 1rem 1.3rem;
+  border: 1px solid #e2e4ea;
+  border-radius: 10px;
+  background: #fff;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+/* Barra de acento a la izquierda: dorada por defecto */
+.achievement::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: #b9bec7;
+}
+
+.achievement--gold::before  { background: #d4a017; }
+.achievement--bronze::before { background: #b08d57; }
+
+.achievement:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(17, 19, 24, 0.08);
+  border-color: #d4a017;
+}
+
+.achievement__top {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.achievement__event {
+  font-weight: 600;
+  color: #111318;
+  margin: 0;
+}
+
+.achievement__detail {
+  margin: 0.25rem 0 0;
+  font-size: 0.92rem;
+  color: #1f2430;
+}
+
+/* Insignias */
+.achievement__badge {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: #444a56;
+  border: 1px solid #d9dce2;
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+  white-space: nowrap;
+}
+
+.achievement__badge--gold {
+  color: #8a6d1a;
+  background: #fdf6e3;
+  border-color: #e5d9a8;
+}
+
+.achievement__badge--bronze {
+  color: #7a5c33;
+  background: #faf1e6;
+  border-color: #e3cdb0;
+}
