@@ -1,0 +1,78 @@
+<!--
+  Contenido de la sección Contacto (el <h2> vive en index.html).
+  EDITAR: tu correo, tu LinkedIn y el ID de Formspree del formulario.
+-->
+<div class="contact">
+
+  <div class="contact__direct">
+    <p class="contact__text">
+      Escríbeme por el medio que prefieras o usa el formulario. Cuéntame brevemente qué necesitas y te respondo.
+    </p>
+
+    <ul class="contact__list">
+      <li>
+        <a class="contact__item" href="mailto:tu@correo.com">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-mail"/></svg>
+          <span class="contact__body">
+            <span class="contact__label">Correo</span>
+            <span class="contact__value">tu@correo.com</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="contact__item" href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-linkedin"/></svg>
+          <span class="contact__body">
+            <span class="contact__label">LinkedIn</span>
+            <span class="contact__value">linkedin.com/in/tu-usuario</span>
+          </span>
+          <span class="sr-only">(se abre en una pestaña nueva)</span>
+        </a>
+      </li>
+      <li>
+        <a class="contact__item" href="https://github.com/isairey" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" aria-hidden="true"><use href="#i-github"/></svg>
+          <span class="contact__body">
+            <span class="contact__label">GitHub</span>
+            <span class="contact__value">github.com/isairey</span>
+          </span>
+          <span class="sr-only">(se abre en una pestaña nueva)</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!--
+    EDITAR: crea una cuenta gratis en formspree.io, crea un formulario y reemplaza TU_ID
+    por el que te den (algo como xyzabcde). Mientras tanto el envío no funcionará.
+  -->
+  <form class="form" action="https://formspree.io/f/TU_ID" method="POST">
+    <div class="form__field">
+      <label for="cf-name">Nombre</label>
+      <input id="cf-name" name="name" type="text" autocomplete="name" required>
+    </div>
+
+    <div class="form__field">
+      <label for="cf-email">Correo</label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" required>
+    </div>
+
+    <div class="form__field">
+      <label for="cf-message">Mensaje</label>
+      <textarea id="cf-message" name="message" rows="5" required></textarea>
+    </div>
+
+    <input type="hidden" name="_subject" value="Nuevo mensaje desde el portafolio">
+
+    <!-- Campo trampa contra spam: las personas no lo ven; los bots sí lo llenan -->
+    <div class="form__trap" aria-hidden="true">
+      <label>No llenar este campo <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+    </div>
+
+    <div class="form__actions">
+      <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+      <p class="form__status" role="status" aria-live="polite"></p>
+    </div>
+  </form>
+
+</div>
