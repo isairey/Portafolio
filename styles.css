@@ -911,3 +911,115 @@ a.link[target="_blank"]::after {
   background: #faf1e6;
   border-color: #e3cdb0;
 }
+
+
+
+
+/* ============ HABILIDADES ============ */
+.skills {
+  color: #1f2430;
+}
+
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.skill-group {
+  padding: 1.1rem 1.2rem;
+  border: 1px solid #e2e4ea;
+  border-radius: 10px;
+  background: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skill-group:hover {
+  border-color: #b9c0cc;
+  box-shadow: 0 4px 14px rgba(17, 19, 24, 0.06);
+}
+
+.skill-group__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.8rem;
+}
+
+.skill-group__title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111318;
+}
+
+.skill-group__count {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #555c6b;
+  background: #f1f2f5;
+  border-radius: 999px;
+  padding: 0.15rem 0.55rem;
+}
+
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  color: #1f2430;
+  background: #f6f7f9;
+  border: 1px solid #e2e4ea;
+  border-radius: 6px;
+  padding: 0.28rem 0.65rem;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.tag::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #c3c8d2;
+  flex-shrink: 0;
+}
+
+/* Tecnologías principales: punto lleno de color de acento */
+.tag--core::before {
+  background: #2563eb;
+}
+
+.tag:hover {
+  background: #eef1f6;
+  border-color: #b9c0cc;
+}
+
+/* Habilidades personales: texto corrido, sin chips */
+.skills__soft {
+  margin-top: 1.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid #e8eaef;
+}
+
+.skills__soft-title {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111318;
+}
+
+.skills__soft-text {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #1f2430;
+  line-height: 1.6;
+}
