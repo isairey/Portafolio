@@ -1,78 +1,254 @@
-<!--
-  Contenido de la sección Contacto (el <h2> vive en index.html).
-  EDITAR: tu correo, tu LinkedIn y el ID de Formspree del formulario.
--->
 <div class="contact">
 
   <div class="contact__direct">
-    <p class="contact__text">
-      Escríbeme por el medio que prefieras o usa el formulario. Cuéntame brevemente qué necesitas y te respondo.
-    </p>
+
+    <div class="contact__header">
+      <span class="section-badge">
+        Disponible para nuevas oportunidades
+      </span>
+
+      <h3 class="contact__title">
+        Construyamos algo increíble juntos
+      </h3>
+
+      <p class="contact__text">
+        Soy desarrollador Full Stack especializado en aplicaciones web,
+        sistemas empresariales, soluciones móviles y proyectos de innovación.
+        Si buscas apoyo para desarrollar un producto, mejorar procesos,
+        crear un ERP, una aplicación móvil o colaborar en un proyecto tecnológico,
+        estaré encantado de conversar contigo.
+      </p>
+    </div>
 
     <ul class="contact__list">
+
       <li>
-        <a class="contact__item" href="mailto:tu@correo.com">
-          <svg width="20" height="20" aria-hidden="true"><use href="#i-mail"/></svg>
+        <a
+          class="contact__item"
+          href="mailto:isaireyes2003@gmail.com"
+        >
+          <svg width="20" height="20" aria-hidden="true">
+            <use href="#i-mail"></use>
+          </svg>
+
           <span class="contact__body">
-            <span class="contact__label">Correo</span>
-            <span class="contact__value">tu@correo.com</span>
+            <span class="contact__label">
+              Correo electrónico
+            </span>
+
+            <span class="contact__value">
+              isaireyes2003@gmail.com
+            </span>
           </span>
         </a>
       </li>
+
       <li>
-        <a class="contact__item" href="https://www.linkedin.com/in/tu-usuario" target="_blank" rel="noopener noreferrer">
-          <svg width="20" height="20" aria-hidden="true"><use href="#i-linkedin"/></svg>
+        <a
+          class="contact__item"
+          href="https://www.linkedin.com/in/TU-USUARIO"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="20" height="20" aria-hidden="true">
+            <use href="#i-linkedin"></use>
+          </svg>
+
           <span class="contact__body">
-            <span class="contact__label">LinkedIn</span>
-            <span class="contact__value">linkedin.com/in/tu-usuario</span>
+            <span class="contact__label">
+              LinkedIn
+            </span>
+
+            <span class="contact__value">
+              linkedin.com/in/TU-USUARIO
+            </span>
           </span>
-          <span class="sr-only">(se abre en una pestaña nueva)</span>
         </a>
       </li>
+
       <li>
-        <a class="contact__item" href="https://github.com/isairey" target="_blank" rel="noopener noreferrer">
-          <svg width="20" height="20" aria-hidden="true"><use href="#i-github"/></svg>
+        <a
+          class="contact__item"
+          href="https://github.com/isairey"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="20" height="20" aria-hidden="true">
+            <use href="#i-github"></use>
+          </svg>
+
           <span class="contact__body">
-            <span class="contact__label">GitHub</span>
-            <span class="contact__value">github.com/isairey</span>
+            <span class="contact__label">
+              GitHub
+            </span>
+
+            <span class="contact__value">
+              github.com/isairey
+            </span>
           </span>
-          <span class="sr-only">(se abre en una pestaña nueva)</span>
         </a>
       </li>
+
+      <li>
+        <div class="contact__item">
+          <span style="font-size: 20px;">📍</span>
+
+          <span class="contact__body">
+            <span class="contact__label">
+              Ubicación
+            </span>
+
+            <span class="contact__value">
+              Tlaxiaco, Oaxaca, México
+            </span>
+          </span>
+        </div>
+      </li>
+
+      <li>
+        <div class="contact__item">
+          <span style="font-size: 20px;">💼</span>
+
+          <span class="contact__body">
+            <span class="contact__label">
+              Disponibilidad
+            </span>
+
+            <span class="contact__value">
+              Freelance • Remoto • Tiempo completo
+            </span>
+          </span>
+        </div>
+      </li>
+
     </ul>
+
+    <div class="contact__highlights">
+
+      <div class="contact__highlight">
+        <strong>+80 Tecnologías</strong>
+        <span>Desarrollo Full Stack</span>
+      </div>
+
+      <div class="contact__highlight">
+        <strong>Web & Móvil</strong>
+        <span>React, Laravel y Flutter</span>
+      </div>
+
+      <div class="contact__highlight">
+        <strong>ERP & Automatización</strong>
+        <span>Soluciones empresariales</span>
+      </div>
+
+    </div>
+
   </div>
 
-  <!--
-    EDITAR: crea una cuenta gratis en formspree.io, crea un formulario y reemplaza TU_ID
-    por el que te den (algo como xyzabcde). Mientras tanto el envío no funcionará.
-  -->
-  <form class="form" action="https://formspree.io/f/TU_ID" method="POST">
-    <div class="form__field">
-      <label for="cf-name">Nombre</label>
-      <input id="cf-name" name="name" type="text" autocomplete="name" required>
+  <form class="form" action="https://formspree.io/f/xpwxyzab" method="POST">
+
+    <div class="form__header">
+      <h3 class="form__title">
+        Envíame un mensaje
+      </h3>
+
+      <p class="form__subtitle">
+        Cuéntame tu idea o necesidad y responderé lo antes posible.
+      </p>
     </div>
 
     <div class="form__field">
-      <label for="cf-email">Correo</label>
-      <input id="cf-email" name="email" type="email" autocomplete="email" required>
+      <label for="cf-name">
+        Nombre completo
+      </label>
+
+      <input
+        id="cf-name"
+        name="name"
+        type="text"
+        autocomplete="name"
+        placeholder="Tu nombre"
+        required
+      >
     </div>
 
     <div class="form__field">
-      <label for="cf-message">Mensaje</label>
-      <textarea id="cf-message" name="message" rows="5" required></textarea>
+      <label for="cf-email">
+        Correo electrónico
+      </label>
+
+      <input
+        id="cf-email"
+        name="email"
+        type="email"
+        autocomplete="email"
+        placeholder="correo@ejemplo.com"
+        required
+      >
     </div>
 
-    <input type="hidden" name="_subject" value="Nuevo mensaje desde el portafolio">
+    <div class="form__field">
+      <label for="cf-subject">
+        Proyecto o asunto
+      </label>
 
-    <!-- Campo trampa contra spam: las personas no lo ven; los bots sí lo llenan -->
-    <div class="form__trap" aria-hidden="true">
-      <label>No llenar este campo <input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label>
+      <input
+        id="cf-subject"
+        name="subject"
+        type="text"
+        placeholder="Ej. Desarrollo de ERP Municipal"
+        required
+      >
+    </div>
+
+    <div class="form__field">
+      <label for="cf-message">
+        Descripción
+      </label>
+
+      <textarea
+        id="cf-message"
+        name="message"
+        rows="6"
+        placeholder="Describe tu proyecto, requerimientos o propuesta..."
+        required
+      ></textarea>
+    </div>
+
+    <input
+      type="hidden"
+      name="_subject"
+      value="Nuevo mensaje desde el portafolio de Isai Reyes Peña"
+    >
+
+    <div class="form__trap" aria-hidden="true" style="display:none;">
+      <label>
+        No llenar este campo
+        <input
+          type="text"
+          name="_gotcha"
+          tabindex="-1"
+          autocomplete="off"
+        >
+      </label>
     </div>
 
     <div class="form__actions">
-      <button class="btn btn--primary" type="submit">Enviar mensaje</button>
-      <p class="form__status" role="status" aria-live="polite"></p>
+
+      <button
+        class="btn btn--primary"
+        type="submit"
+      >
+        Enviar mensaje
+      </button>
+
+      <p
+        class="form__status"
+        role="status"
+        aria-live="polite"
+      ></p>
+
     </div>
+
   </form>
 
 </div>
