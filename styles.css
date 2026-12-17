@@ -2031,3 +2031,351 @@ a.contact__item:hover {
     width: 100%;
   }
 }
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   SOBRE MÍ — MODO OSCURO
+========================================= */
+
+[data-theme="dark"] .about {
+  color: #E5E7EB;
+}
+
+[data-theme="dark"] .about__lead {
+  color: #F5F7FA;
+}
+
+[data-theme="dark"] .about__text p:not(.about__lead) {
+  color: #B8C0CC;
+}
+
+/* Datos personales */
+[data-theme="dark"] .facts {
+  background: #1C211C;
+  border: 1px solid #303730;
+  border-radius: 12px;
+}
+
+[data-theme="dark"] .facts__row {
+  border-color: #343B34;
+}
+
+[data-theme="dark"] .facts__row dt {
+  color: #929C91;
+}
+
+[data-theme="dark"] .facts__row dd {
+  color: #E5EAE2;
+}
+
+/* =========================================
+   LOGROS EN ROBÓTICA — MODO OSCURO
+========================================= */
+
+[data-theme="dark"] .achievements {
+  background: #1C211C;
+  border: 1px solid #303730;
+  border-radius: 14px;
+  color: #E5E7EB;
+}
+
+[data-theme="dark"] .achievements__title {
+  color: #F5F7FA;
+}
+
+[data-theme="dark"] .achievements__summary {
+  color: #A7B0A5;
+}
+
+[data-theme="dark"] .achievement {
+  background: #252B25;
+  border: 1px solid #363E36;
+  border-radius: 10px;
+}
+
+[data-theme="dark"] .achievement__event {
+  color: #F1F5EF;
+}
+
+[data-theme="dark"] .achievement__detail {
+  color: #AEB8AC;
+}
+
+/* Medallas */
+[data-theme="dark"] .achievement__badge--gold {
+  background: #493B17;
+  color: #F7D66B;
+  border: 1px solid #796124;
+}
+
+[data-theme="dark"] .achievement__badge--bronze {
+  background: #4B3024;
+  color: #F0B18C;
+  border: 1px solid #79503A;
+}
+
+[data-theme="dark"] .achievement__badge:not(
+  .achievement__badge--gold,
+  .achievement__badge--bronze
+) {
+  background: #303A30;
+  color: #B8E986;
+  border: 1px solid #465A3C;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   PROYECTOS — MODO OSCURO
+========================================= */
+
+/* Contenedor de proyectos */
+[data-theme="dark"] .projects {
+  color: #E5E7EB;
+}
+
+/* Tarjetas */
+[data-theme="dark"] .project {
+  background: #1C211C;
+  border: 1px solid #303730;
+  border-radius: 14px;
+  color: #E5E7EB;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.16);
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Efecto hover */
+[data-theme="dark"] .project:hover {
+  border-color: #789C4C;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+  transform: translateY(-3px);
+}
+
+/* Título */
+[data-theme="dark"] .project__title {
+  color: #F5F7FA;
+}
+
+/* Descripción */
+[data-theme="dark"] .project__desc {
+  color: #B8C0CC;
+  line-height: 1.75;
+}
+
+/* Código inline */
+[data-theme="dark"] .project__desc code {
+  background: #303730;
+  color: #B9E986;
+  border: 1px solid #414B3F;
+  border-radius: 4px;
+  padding: 2px 5px;
+}
+
+/* =========================================
+   TECNOLOGÍAS
+========================================= */
+
+[data-theme="dark"] .tags {
+  color: #DCE5D8;
+}
+
+[data-theme="dark"] .tag {
+  background: #293229;
+  color: #B9DDA0;
+  border: 1px solid #3B4B38;
+  border-radius: 6px;
+}
+
+/* =========================================
+   ENLACES
+========================================= */
+
+[data-theme="dark"] .project__links .link {
+  color: #B2E85A;
+  text-decoration-color: transparent;
+  transition:
+    color 0.2s ease,
+    text-decoration-color 0.2s ease;
+}
+
+[data-theme="dark"] .project__links .link:hover {
+  color: #D0F69B;
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+}
+
+/* =========================================
+   ESTADO DE PROYECTOS
+========================================= */
+
+[data-theme="dark"] .project__status {
+  background: #3D351B;
+  color: #F3D477;
+  border: 1px solid #665528;
+  border-radius: 5px;
+}
+
+/* Accesibilidad: movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="dark"] .project {
+    transition: none;
+  }
+
+  [data-theme="dark"] .project:hover {
+    transform: none;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   SKILLS — MODO OSCURO
+========================================= */
+
+/* Contenedor general */
+[data-theme="dark"] .skills {
+  color: #E5E7EB;
+}
+
+/* Grid */
+[data-theme="dark"] .skills__grid {
+  color: #E5E7EB;
+}
+
+/* =========================================
+   GRUPOS DE TECNOLOGÍAS
+========================================= */
+
+[data-theme="dark"] .skill-group {
+  background: #1C211C;
+  border: 1px solid #303730;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
+  transition:
+    border-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+[data-theme="dark"] .skill-group:hover {
+  border-color: #789C4C;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Encabezados */
+[data-theme="dark"] .skill-group__header {
+  border-bottom: 1px solid #343B34;
+  padding-bottom: 12px;
+  margin-bottom: 16px;
+}
+
+[data-theme="dark"] .skill-group__title {
+  color: #F5F7FA;
+}
+
+/* Contador */
+[data-theme="dark"] .skill-group__count {
+  background: #303A30;
+  color: #B2E85A;
+  border: 1px solid #465A3C;
+  border-radius: 6px;
+}
+
+/* =========================================
+   ETIQUETAS DE TECNOLOGÍAS
+========================================= */
+
+/* Tecnologías normales */
+[data-theme="dark"] .skill-group .tag {
+  background: #293229;
+  color: #C4CEC1;
+  border: 1px solid #3B463A;
+  border-radius: 6px;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* Tecnologías principales */
+[data-theme="dark"] .skill-group .tag--core {
+  background: #34452B;
+  color: #C6F18E;
+  border: 1px solid #587440;
+  font-weight: 600;
+}
+
+/* Hover etiquetas */
+[data-theme="dark"] .skill-group .tag:hover {
+  background: #354332;
+  color: #E0F7C5;
+  border-color: #789C4C;
+}
+
+/* =========================================
+   HABILIDADES PERSONALES
+========================================= */
+
+[data-theme="dark"] .skills__soft {
+  background: #1C211C;
+  border: 1px solid #303730;
+  border-radius: 14px;
+  color: #E5E7EB;
+}
+
+[data-theme="dark"] .skills__soft-title {
+  color: #F5F7FA;
+}
+
+[data-theme="dark"] .skills__soft-text {
+  color: #B8C0CC;
+  line-height: 1.8;
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  [data-theme="dark"] .skill-group,
+  [data-theme="dark"] .skill-group .tag {
+    transition: none;
+  }
+
+  [data-theme="dark"] .skill-group:hover {
+    transform: none;
+  }
+}
