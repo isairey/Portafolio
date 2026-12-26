@@ -135,26 +135,21 @@ Principales contribuciones:
 ## Estructura del proyecto
 
 ```text
-DevBlog/
-│
-├── assets/
-│   ├── images/
-│   ├── icons/
-│   └── fonts/
-│
-├── css/
-│   ├── styles.css
-│   ├── responsive.css
-│   └── animations.css
-│
-├── js/
-│   ├── main.js
-│   ├── projects.js
-│   ├── navigation.js
-│   └── interactions.js
-│
-├── index.html
-└── README.md
+Directory structure:
+└── isairey-portafolio/
+    ├── README.md
+    ├── index.html
+    ├── script.js
+    ├── styles.css
+    ├── docs/
+    │   └── CNAME
+    └── sections/
+        ├── about.html
+        ├── contact.html
+        ├── experience.html
+        ├── projects.html
+        └── skills.html
+
 ```
 
 *Estructura ilustrativa; puede ajustarse a la organización real del repositorio.*
